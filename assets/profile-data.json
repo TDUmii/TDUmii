@@ -1,7 +1,7 @@
 {
   "login": "TDUmii",
-  "date": "2026-11-28",
-  "date_label": "Nov 28, 2026",
+  "date": "2026-11-29",
+  "date_label": "Nov 29, 2026",
   "public_repos": 22,
   "stars": 7,
   "languages": [
@@ -25,41 +25,6 @@
   "best_day": 51,
   "contribution_total": 669,
   "contributions": [
-    {
-      "date": "2025-11-23",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "level": 0,
@@ -1879,6 +1844,11 @@
       "date": "2026-11-28",
       "level": 1,
       "count": 4
+    },
+    {
+      "date": "2026-11-29",
+      "level": 0,
+      "count": 0
     }
   ],
   "projects": [
@@ -1924,7 +1894,7 @@
     "https://api.github.com/repos/TDUmii/QuietShare/releases",
     "https://api.github.com/repos/TDUmii/BackgroundAutomationStudio/releases"
   ],
-  "fetched_at": "2026-11-28T07:53:47Z",
+  "fetched_at": "2026-11-29T07:33:04Z",
   "latest_releases": [
     {
       "repo": "QuietShare",
@@ -1957,7 +1927,7 @@
       "highlight": "Avoid extra workflow expansion with overlay off."
     }
   ],
-  "updated_label": "Nov 28, 2026 / 14:53 UTC+7",
+  "updated_label": "Nov 29, 2026 / 14:33 UTC+7",
   "repo_summary": {
     "original": 22,
     "fork": 0,

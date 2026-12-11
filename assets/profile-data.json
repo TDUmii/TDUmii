@@ -1,8 +1,8 @@
 {
   "login": "TDUmii",
-  "date": "2026-12-10",
-  "date_label": "Dec 10, 2026",
-  "public_repos": 26,
+  "date": "2026-12-11",
+  "date_label": "Dec 11, 2026",
+  "public_repos": 27,
   "stars": 7,
   "languages": [
     "Python",
@@ -14,16 +14,16 @@
   ],
   "language_counts": {
     "Python": 6,
-    "JavaScript": 7,
+    "JavaScript": 8,
     "HTML": 3,
     "C#": 5,
     "C++": 2,
     "TypeScript": 2
   },
-  "active_days": 87,
-  "recent_contributions": 224,
+  "active_days": 88,
+  "recent_contributions": 219,
   "best_day": 51,
-  "contribution_total": 750,
+  "contribution_total": 761,
   "contributions": [
     {
       "date": "2025-12-07",
@@ -1869,6 +1869,11 @@
       "date": "2026-12-10",
       "level": 0,
       "count": 0
+    },
+    {
+      "date": "2026-12-11",
+      "level": 1,
+      "count": 11
     }
   ],
   "projects": [
@@ -1891,7 +1896,7 @@
       "stargazers_count": 0,
       "updated_at": "2026-11-08T17:47:18Z",
       "forks_count": 0,
-      "pushed_at": "2026-11-22T13:24:26Z",
+      "pushed_at": "2026-12-11T06:17:57Z",
       "archived": false
     },
     {
@@ -1914,17 +1919,17 @@
     "https://api.github.com/repos/TDUmii/QuietShare/releases",
     "https://api.github.com/repos/TDUmii/BackgroundAutomationStudio/releases"
   ],
-  "fetched_at": "2026-12-10T14:31:42Z",
+  "fetched_at": "2026-12-11T15:12:58Z",
   "latest_releases": [
     {
       "repo": "QuietShare",
       "name": "QuietShare",
-      "tag": "v0.25.0",
-      "version": "v0.25.0",
-      "html_url": "https://github.com/TDUmii/QuietShare/releases/tag/v0.25.0",
-      "published_at": "2026-11-22T13:25:03Z",
-      "date_label": "Nov 22, 2026",
-      "highlight": ""
+      "tag": "v0.26.2",
+      "version": "v0.26.2",
+      "html_url": "https://github.com/TDUmii/QuietShare/releases/tag/v0.26.2",
+      "published_at": "2026-12-11T06:18:11Z",
+      "date_label": "Dec 11, 2026",
+      "highlight": "Preserve the in-app update button, automatic version checks and verified..."
     },
     {
       "repo": "umi-bridge",
@@ -1947,9 +1952,9 @@
       "highlight": "Avoid extra workflow expansion with overlay off."
     }
   ],
-  "updated_label": "Dec 10, 2026 / 21:31 UTC+7",
+  "updated_label": "Dec 11, 2026 / 22:12 UTC+7",
   "repo_summary": {
-    "original": 26,
+    "original": 27,
     "fork": 0,
     "archived": 0,
     "total_forks": 0

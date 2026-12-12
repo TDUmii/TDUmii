@@ -1,8 +1,8 @@
 {
   "login": "TDUmii",
-  "date": "2026-12-11",
-  "date_label": "Dec 11, 2026",
-  "public_repos": 27,
+  "date": "2026-12-12",
+  "date_label": "Dec 12, 2026",
+  "public_repos": 28,
   "stars": 7,
   "languages": [
     "Python",
@@ -20,10 +20,10 @@
     "C++": 2,
     "TypeScript": 2
   },
-  "active_days": 88,
-  "recent_contributions": 219,
+  "active_days": 91,
+  "recent_contributions": 201,
   "best_day": 51,
-  "contribution_total": 761,
+  "contribution_total": 791,
   "contributions": [
     {
       "date": "2025-12-07",
@@ -1652,18 +1652,18 @@
     },
     {
       "date": "2026-10-28",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 1
     },
     {
       "date": "2026-10-29",
       "level": 1,
-      "count": 3
+      "count": 5
     },
     {
       "date": "2026-10-30",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 1
     },
     {
       "date": "2026-10-31",
@@ -1798,7 +1798,7 @@
     {
       "date": "2026-11-26",
       "level": 1,
-      "count": 3
+      "count": 8
     },
     {
       "date": "2026-11-27",
@@ -1872,8 +1872,13 @@
     },
     {
       "date": "2026-12-11",
-      "level": 1,
-      "count": 11
+      "level": 2,
+      "count": 13
+    },
+    {
+      "date": "2026-12-12",
+      "level": 2,
+      "count": 19
     }
   ],
   "projects": [
@@ -1896,7 +1901,7 @@
       "stargazers_count": 0,
       "updated_at": "2026-11-08T17:47:18Z",
       "forks_count": 0,
-      "pushed_at": "2026-12-11T06:17:57Z",
+      "pushed_at": "2026-12-12T12:18:19Z",
       "archived": false
     },
     {
@@ -1919,17 +1924,17 @@
     "https://api.github.com/repos/TDUmii/QuietShare/releases",
     "https://api.github.com/repos/TDUmii/BackgroundAutomationStudio/releases"
   ],
-  "fetched_at": "2026-12-11T15:12:58Z",
+  "fetched_at": "2026-12-12T14:51:05Z",
   "latest_releases": [
     {
       "repo": "QuietShare",
       "name": "QuietShare",
-      "tag": "v0.26.2",
-      "version": "v0.26.2",
-      "html_url": "https://github.com/TDUmii/QuietShare/releases/tag/v0.26.2",
-      "published_at": "2026-12-11T06:18:11Z",
-      "date_label": "Dec 11, 2026",
-      "highlight": "Preserve the in-app update button, automatic version checks and verified..."
+      "tag": "v0.26.5",
+      "version": "v0.26.5",
+      "html_url": "https://github.com/TDUmii/QuietShare/releases/tag/v0.26.5",
+      "published_at": "2026-12-12T12:18:56Z",
+      "date_label": "Dec 12, 2026",
+      "highlight": ""
     },
     {
       "repo": "umi-bridge",
@@ -1952,9 +1957,9 @@
       "highlight": "Avoid extra workflow expansion with overlay off."
     }
   ],
-  "updated_label": "Dec 11, 2026 / 22:12 UTC+7",
+  "updated_label": "Dec 12, 2026 / 21:51 UTC+7",
   "repo_summary": {
-    "original": 27,
+    "original": 28,
     "fork": 0,
     "archived": 0,
     "total_forks": 0
